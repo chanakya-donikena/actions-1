@@ -10,10 +10,16 @@ jobs:
               uses: actions/checkout@v7
 
             - name: Welcome Message
-              run: echo "Hi to my first Github Workflow"
-            
-            - name: List Files
-              run: ls -a
+              run: |
+                echo "Hi to my first Github Workflow"
+                ls -lrta
+                cat README.md
 
-            - name: read a file
-              run: cat README.md
+            - name: Print an ASCII Art
+              run: cowsay -f dragon "Run for Dragon...." > Dragon.txt
+            
+#            - name: List Files
+#              run: ls -a
+#
+#            - name: read a file
+#              run: cat README.md
