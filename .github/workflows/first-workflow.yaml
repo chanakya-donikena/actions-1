@@ -1,0 +1,16 @@
+name: My First Workflow
+
+on: push
+
+jobs:
+    first job:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Welcome Message
+              run: echo "Hi to my first Github Workflow"
+            
+            - name: List Files
+              run: ls -a
+
+            - name: read a file
+              run: cat README.md
