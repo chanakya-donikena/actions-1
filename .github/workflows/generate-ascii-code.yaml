@@ -11,16 +11,4 @@ jobs:
               uses: actions/checkout@v7
             
             - name: Install CowSay
-              run: sudo apt-get install cowsay -y
-
-            - name: Execute Cowsay command
-              run: cowsay -f dragon "run for cover.. I am DRAGON.... RAWRR" >> dragon.txt
-
-            - name: Test whether file exists
-              run: grep -i "dragon" dragon.txt
-
-            - name: Read File
-              run: cat dragon.txt
-
-            - name: List Repo files
-              run: ls -lrta
+              run: ./ascii-script.sh
